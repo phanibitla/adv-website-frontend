@@ -1,0 +1,1214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sadanandam Bitla | Criminal Law Advocate</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <style>
+      :root {
+        --navy: #0f1b2d;
+        --navy-light: #172841;
+        --gold: #b69b5b;
+        --ivory: #f7f3eb;
+        --gray: #6f7782;
+        --light-gray: #e9ecef;
+        --white: #ffffff;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        --radius: 18px;
+        --transition: all 0.35s ease;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: var(--ivory);
+        color: var(--navy);
+        line-height: 1.7;
+        overflow-x: hidden;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .container {
+        width: min(1180px, 92%);
+        margin: auto;
+      }
+
+      section {
+        padding: 90px 0;
+      }
+
+      .section-title {
+        font-size: 2.4rem;
+        margin-bottom: 18px;
+        font-weight: 700;
+        color: var(--navy);
+        position: relative;
+      }
+
+      .section-title::after {
+        content: "";
+        width: 70px;
+        height: 4px;
+        background: var(--gold);
+        display: block;
+        margin-top: 12px;
+        border-radius: 10px;
+      }
+
+      .section-subtitle {
+        color: var(--gray);
+        max-width: 760px;
+        margin-bottom: 50px;
+        font-size: 1.02rem;
+      }
+
+      /* NAVBAR */
+
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 999;
+        background: rgba(15, 27, 45, 0.95);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+      }
+
+      .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 78px;
+      }
+
+      .logo {
+        color: var(--white);
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+
+      .logo span {
+        color: var(--gold);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 28px;
+        list-style: none;
+      }
+
+      .nav-links a {
+        color: var(--white);
+        font-size: 0.95rem;
+        transition: var(--transition);
+      }
+
+      .nav-links a:hover {
+        color: var(--gold);
+      }
+
+      .menu-btn {
+        display: none;
+        font-size: 1.7rem;
+        color: var(--white);
+        cursor: pointer;
+      }
+
+      /* HERO */
+
+      .hero {
+        min-height: 100vh;
+        background:
+          linear-gradient(rgba(15, 27, 45, 0.88), rgba(15, 27, 45, 0.92)),
+          url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1600&auto=format&fit=crop")
+            center/cover;
+        display: flex;
+        align-items: center;
+        color: var(--white);
+        position: relative;
+      }
+
+      .hero-content {
+        max-width: 760px;
+        animation: fadeUp 1s ease;
+      }
+
+      .hero-tag {
+        display: inline-block;
+        padding: 10px 18px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 999px;
+        margin-bottom: 24px;
+        color: var(--gold);
+        background: rgba(255, 255, 255, 0.06);
+        font-size: 0.92rem;
+      }
+
+      .hero h1 {
+        font-size: 4rem;
+        line-height: 1.1;
+        margin-bottom: 24px;
+        font-weight: 800;
+      }
+
+      .hero p {
+        font-size: 1.12rem;
+        color: #d6d9df;
+        margin-bottom: 34px;
+        max-width: 680px;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        padding: 15px 28px;
+        border-radius: 12px;
+        border: none;
+        cursor: pointer;
+        font-weight: 600;
+        transition: var(--transition);
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 0.98rem;
+      }
+
+      .btn-primary {
+        background: var(--gold);
+        color: var(--navy);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow);
+      }
+
+      .btn-secondary {
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        background: transparent;
+        color: var(--white);
+      }
+
+      .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      /* STATS */
+
+      .stats {
+        margin-top: -70px;
+        position: relative;
+        z-index: 5;
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+
+      .stat-card {
+        background: var(--white);
+        border-radius: var(--radius);
+        padding: 35px;
+        box-shadow: var(--shadow);
+        text-align: center;
+        transition: var(--transition);
+      }
+
+      .stat-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .stat-card h3 {
+        font-size: 2.4rem;
+        color: var(--gold);
+        margin-bottom: 10px;
+      }
+
+      .stat-card p {
+        color: var(--gray);
+        font-size: 0.96rem;
+      }
+
+      /* ABOUT */
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .about-card {
+        background: var(--white);
+        padding: 40px;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+      }
+
+      .about-list {
+        list-style: none;
+        margin-top: 28px;
+      }
+
+      .about-list li {
+        margin-bottom: 14px;
+        color: var(--gray);
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .about-image {
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        min-height: 500px;
+      }
+
+      .about-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      /* PRACTICE */
+
+      .practice-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+      }
+
+      .practice-card {
+        background: var(--white);
+        padding: 35px;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        border: 1px solid transparent;
+      }
+
+      .practice-card:hover {
+        transform: translateY(-8px);
+        border-color: rgba(182, 155, 91, 0.3);
+      }
+
+      .practice-card h3 {
+        margin-bottom: 16px;
+        color: var(--navy);
+        font-size: 1.25rem;
+      }
+
+      .practice-card p {
+        color: var(--gray);
+        font-size: 0.96rem;
+      }
+
+      /* MATTERS */
+
+      .matters {
+        background: var(--navy);
+        color: var(--white);
+      }
+
+      .matters .section-title,
+      .matters .section-subtitle {
+        color: var(--white);
+      }
+
+      .matter-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+
+      .matter-card {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        padding: 32px;
+        border-radius: var(--radius);
+        transition: var(--transition);
+      }
+
+      .matter-card:hover {
+        transform: translateY(-5px);
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      .matter-card h3 {
+        color: var(--gold);
+        margin-bottom: 12px;
+      }
+
+      .matter-card p {
+        color: #d5dae2;
+      }
+
+      /* TESTIMONIALS */
+
+      .testimonial-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+
+      .testimonial {
+        background: var(--white);
+        padding: 35px;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        position: relative;
+      }
+
+      .testimonial::before {
+        content: "“";
+        position: absolute;
+        top: 20px;
+        right: 25px;
+        font-size: 5rem;
+        color: rgba(182, 155, 91, 0.12);
+        font-family: serif;
+      }
+
+      .testimonial p {
+        color: var(--gray);
+        margin-bottom: 22px;
+      }
+
+      .client {
+        font-weight: 700;
+        color: var(--navy);
+      }
+
+      /* FAQ */
+
+      .faq-item {
+        background: var(--white);
+        border-radius: 14px;
+        margin-bottom: 18px;
+        overflow: hidden;
+        box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+      }
+
+      .faq-question {
+        padding: 22px 26px;
+        cursor: pointer;
+        font-weight: 600;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+        padding: 0 26px;
+        color: var(--gray);
+      }
+
+      .faq-item.active .faq-answer {
+        max-height: 300px;
+        padding: 0 26px 24px;
+      }
+
+      /* CONTACT */
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+
+      .contact-card {
+        background: var(--white);
+        padding: 40px;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+      }
+
+      .contact-info {
+        margin-bottom: 22px;
+      }
+
+      .contact-info h4 {
+        margin-bottom: 6px;
+        color: var(--navy);
+      }
+
+      .contact-info p {
+        color: var(--gray);
+      }
+
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 16px;
+        border-radius: 12px;
+        border: 1px solid #d8dce3;
+        font-size: 0.96rem;
+        outline: none;
+        transition: var(--transition);
+        background: #fff;
+      }
+
+      input:focus,
+      textarea:focus {
+        border-color: var(--gold);
+        box-shadow: 0 0 0 4px rgba(182, 155, 91, 0.12);
+      }
+
+      textarea {
+        min-height: 150px;
+        resize: vertical;
+      }
+
+      iframe {
+        width: 100%;
+        border: none;
+        border-radius: 16px;
+        min-height: 320px;
+        margin-top: 24px;
+      }
+
+      /* FOOTER */
+
+      footer {
+        background: var(--navy);
+        color: #c7cfdb;
+        padding: 40px 0;
+        text-align: center;
+      }
+
+      footer p {
+        font-size: 0.95rem;
+      }
+
+      /* FLOATING BUTTONS */
+
+      .floating-buttons {
+        position: fixed;
+        right: 18px;
+        bottom: 20px;
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .float-btn {
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 1.3rem;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        transition: var(--transition);
+      }
+
+      .float-btn:hover {
+        transform: translateY(-4px);
+      }
+
+      .call-btn {
+        background: var(--gold);
+        color: var(--navy);
+      }
+
+      .whatsapp-btn {
+        background: #25d366;
+      }
+
+      /* ANIMATION */
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: 1s ease;
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* RESPONSIVE */
+
+      @media (max-width: 992px) {
+        .hero h1 {
+          font-size: 3rem;
+        }
+
+        .stats-grid,
+        .practice-grid,
+        .testimonial-grid,
+        .matter-grid,
+        .contact-grid,
+        .about-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .nav-links {
+          position: absolute;
+          top: 78px;
+          left: 0;
+          width: 100%;
+          background: var(--navy);
+          flex-direction: column;
+          padding: 25px;
+          display: none;
+        }
+
+        .nav-links.active {
+          display: flex;
+        }
+
+        .menu-btn {
+          display: block;
+        }
+
+        .hero {
+          text-align: center;
+        }
+
+        .hero-buttons {
+          justify-content: center;
+        }
+
+        .hero h1 {
+          font-size: 2.4rem;
+        }
+
+        section {
+          padding: 75px 0;
+        }
+
+        .section-title {
+          font-size: 2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+
+    <header>
+      <div class="container navbar">
+        <div class="logo">ADV. <span>Sadanandam Bitla</span></div>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#practice">Practice Areas</a></li>
+          <li><a href="#matters">Matters</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn" id="menuBtn">☰</div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-tag">
+            Criminal Law Advocate | 20+ Years Experience
+          </div>
+
+          <h1>Trusted Legal Representation in IPC Criminal Matters</h1>
+
+          <p>
+            Sadanandam Bitla, is a senior criminal law advocate with over 20+
+            years of courtroom experience and more than 10+ years serving as an
+            SBH, SBI Panel Advocate. Known for strategic litigation,
+            professional ethics, and client confidentiality.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="tel:+910000000000" class="btn btn-primary">
+              📞 Call Now
+            </a>
+
+            <a
+              href="https://wa.me/919701891089?text=Hello"
+              target="_blank"
+              class="btn btn-secondary"
+            >
+              💬 WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+
+    <section class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <h3>25+</h3>
+            <p>Years in Criminal Litigation</p>
+          </div>
+
+          <div class="stat-card reveal">
+            <h3>20+</h3>
+            <p>Years as SBI Panel Advocate</p>
+          </div>
+
+          <div class="stat-card reveal">
+            <h3>1000+</h3>
+            <p>Cases Handled</p>
+          </div>
+
+          <div class="stat-card reveal">
+            <h3>24/7</h3>
+            <p>Legal Consultation Support</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About The Advocate</h2>
+        <p class="section-subtitle reveal">
+          Dedicated legal representation with decades of courtroom experience,
+          professional integrity, and strategic criminal defense expertise.
+        </p>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <!-- <p> -->
+            <!-- Sadanandam Bitla has represented clients across a wide range of IPC criminal matters including bail proceedings, white-collar offenses, financial fraud, cybercrime, domestic disputes, property disputes, and trial litigation. -->
+            <!-- </p> -->
+            <p>
+              <b>Sadanandam Bitla</b> is a dedicated and experienced legal
+              professional known for delivering practical,
+              <b>result-oriented</b> legal solutions with integrity,
+              professionalism, and commitment. With extensive courtroom
+              experience and decades of legal practice, the advocate has
+              successfully represented individuals, businesses, and institutions
+              across a broad spectrum of
+              <b>civil, criminal, financial, and corporate </b>matters.
+            </p>
+            <br />
+            <br />
+            <p>
+              Over the years, the advocate has built a reputation for meticulous
+              legal preparation, <b>strategic litigation</b>, and
+              <b>client-focused</b> representation. <br /><br />
+              Every case is approached with
+              <b>careful analysis, confidentiality</b>, and a
+              <b>deep understanding</b> of the legal system to ensure that
+              clients receive strong and effective legal support.
+            </p>
+            <br />
+            <br />
+            <p>
+              As an SBH, SBI Panel Advocate for over a couple of decades, the
+              advocate has also handled sensitive financial recovery matters,
+              banking litigation, and advisory work with professionalism and
+              precision.
+            </p>
+            <ul class="about-list">
+              <li>✔ High Court & District Court Representation</li>
+              <li>✔ Criminal Defense & Bail Matters</li>
+              <li>✔ Corporate & Financial Disputes</li>
+              <li>✔ Client-Centric Confidential Legal Strategy</li>
+            </ul>
+          </div>
+
+          <div class="about-image reveal">
+            <!-- <img  src="https://lh3.googleusercontent.com/d/1EvVCFF8Dln159-7YIHIfl7tqXovpnTWR=w2000" alt="Professional Advocate Portrait" height="70%" width="70%"> -->
+            <!-- <img  src="https://lh3.googleusercontent.com/d/10pajpDmRkufQDZN7l6A_i5cQ690W7O4O" alt="Professional Advocate Portrait"> -->
+            <img
+              src="https://lh3.googleusercontent.com/d/1Vl48_BsrGuSsO2xahc8wAAemBjiKIyYq"
+              alt="Professional Advocate Portrait"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRACTICE AREAS -->
+
+    <section id="practice">
+      <div class="container">
+        <h2 class="section-title reveal">Practice Areas</h2>
+
+        <p class="section-subtitle reveal">
+          Comprehensive criminal litigation and legal advisory services with a
+          focus on strategic representation and efficient resolution.
+        </p>
+
+        <div class="practice-grid">
+          <div class="practice-card reveal">
+            <h3>IPC Criminal Cases</h3>
+            <p>
+              Defense and prosecution assistance in criminal matters under
+              various IPC provisions including assault, cheating, criminal
+              breach of trust, and related offenses.
+            </p>
+          </div>
+
+          <div class="practice-card reveal">
+            <h3>Bail & Anticipatory Bail</h3>
+            <p>
+              Immediate legal assistance for regular bail, anticipatory bail,
+              and emergency criminal litigation support.
+            </p>
+          </div>
+
+          <div class="practice-card reveal">
+            <h3>Financial & Banking Litigation</h3>
+            <p>
+              Advisory and representation in loan recovery, banking disputes,
+              financial fraud, and SBH / SBI panel matters.
+            </p>
+          </div>
+
+          <div class="practice-card reveal">
+            <h3>Cyber Crime Cases</h3>
+            <p>
+              Legal assistance in cyber fraud, online harassment, digital
+              evidence, and technology-related offenses.
+            </p>
+          </div>
+
+          <div class="practice-card reveal">
+            <h3>White Collar Crimes</h3>
+            <p>
+              Representation in corporate fraud, forgery, misappropriation, and
+              commercial criminal litigation.
+            </p>
+          </div>
+
+          <div class="practice-card reveal">
+            <h3>Trial & Appellate Litigation</h3>
+            <p>
+              Strong courtroom advocacy before trial courts, sessions courts,
+              and appellate forums.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTABLE MATTERS -->
+
+    <section class="matters" id="matters">
+      <div class="container">
+        <h2 class="section-title reveal">Notable Matters Handled</h2>
+
+        <div class="matter-grid">
+          <div class="matter-card reveal">
+            <h3>High-Value Financial Fraud Matter</h3>
+            <p>
+              Successfully represented SBI Bank in a multi-party financial
+              dispute involving banking and fraud allegations with favorable
+              interim relief.
+            </p>
+          </div>
+
+          <div class="matter-card reveal">
+            <h3>Complex Bail Proceedings</h3>
+            <p>
+              Secured anticipatory bail in a sensitive IPC criminal matter
+              involving multiple accused parties and extensive documentation.
+            </p>
+          </div>
+
+          <div class="matter-card reveal">
+            <h3>Banking Recovery Litigation</h3>
+            <p>
+              Represented banking interests in recovery proceedings and
+              litigation strategy as SBI panel advocate.
+            </p>
+          </div>
+
+          <div class="matter-card reveal">
+            <h3>Cybercrime Defense</h3>
+            <p>
+              Assisted clients in digital fraud and cyber investigation matters
+              involving electronic evidence analysis.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+
+    <section id="testimonials">
+      <div class="container">
+        <h2 class="section-title reveal">Client Testimonials</h2>
+
+        <div class="testimonial-grid">
+          <div class="testimonial reveal">
+            <p>
+              “Professional, calm, and extremely knowledgeable. The advocate
+              handled my criminal matter with complete dedication and
+              transparency.”
+            </p>
+            <div class="client">
+              — Prof. Malla Reddy,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retd.
+              Professor in OU
+            </div>
+          </div>
+
+          <div class="testimonial reveal">
+            <p>
+              “Exceptional courtroom strategy and guidance throughout the case.
+              I highly recommend the services for serious legal matters.”
+            </p>
+            <div class="client">
+              — Ravi Shaker,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SBI Bank RM
+            </div>
+          </div>
+
+          <div class="testimonial reveal">
+            <p>
+              “One of the most reliable legal professionals I have worked with.
+              Prompt communication and strong representation.”
+            </p>
+            <div class="client">
+              — Rufia Rub,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SBI AGM Law
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+
+    <section id="faq">
+      <div class="container">
+        <h2 class="section-title reveal">Frequently Asked Questions</h2>
+
+        <div class="faq-item reveal">
+          <div class="faq-question">
+            Do you handle anticipatory bail matters?
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Yes. Assistance is available for anticipatory bail, regular bail,
+              and urgent criminal proceedings.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <div class="faq-question">
+            Which courts do you practice in?
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              District Courts, Sessions Courts, and High Court jurisdictions.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <div class="faq-question">
+            Are consultations confidential?
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Absolutely. All discussions and legal consultations are handled
+              with strict confidentiality and professional ethics.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item reveal">
+          <div class="faq-question">
+            Can I contact through WhatsApp?
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            <p>
+              Yes. Clients may contact directly via WhatsApp for consultation
+              requests and appointment scheduling.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title reveal">Contact & Consultation</h2>
+
+        <p class="section-subtitle reveal">
+          Schedule a confidential legal consultation regarding criminal
+          litigation, banking matters, or legal advisory support.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-info">
+              <h4>Advocate Name</h4>
+              <p>Sadanandam Bitla</p>
+            </div>
+
+            <div class="contact-info">
+              <h4>Phone</h4>
+              <p>+91 9701891089</p>
+            </div>
+
+            <div class="contact-info">
+              <h4>Email</h4>
+              <p>bitlasadanandam61@gmail.com</p>
+            </div>
+
+            <div class="contact-info">
+              <h4>Office Address</h4>
+              <p>
+                #102, 11-1-439,<br />Baba Residency,<br />Floor-1,<br />Mylargadda,<br />Chilkalguda,<br />Secunderabad,<br />Telanagana,<br />500061
+              </p>
+            </div>
+
+            <!-- <iframe -->
+            <!-- title="Office Location Map" -->
+            <!-- src="https://maps.app.goo.gl/gJZ3M5LCAi4FiBM59" -->
+            <!-- loading="lazy" -->
+            <!-- allowfullscreen> -->
+            <!-- </iframe> -->
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7345.785984044059!2d78.51052674103647!3d17.42507122039221!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb9b3b4635d181%3A0x680e3163b899d150!2sBaba%20Residency!5e1!3m2!1sen!2sin!4v1779429047488!5m2!1sen!2sin"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+
+          <div class="contact-card reveal">
+            <form id="contactForm">
+              <input
+                type="text"
+                name="name"
+                placeholder="Full Name"
+                required
+                aria-label="Full Name"
+              />
+
+              <input
+                type="email"
+                name="email"
+                placeholder="Email Address"
+                required
+                aria-label="Email Address"
+              />
+
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Phone Number"
+                required
+                aria-label="Phone Number"
+              />
+
+              <textarea
+                name="message"
+                placeholder="Describe your legal matter..."
+                required
+                aria-label="Message"
+              >
+              </textarea>
+
+              <button type="submit" class="btn btn-primary">
+                Submit Consultation Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <div class="container">
+        <p>
+          © 2026 Sadanandam Bitla. All Rights Reserved. | Criminal Law Advocate
+          | Designed for Professional Legal Practice
+        </p>
+      </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+
+    <div class="floating-buttons">
+      <a
+        href="tel:+91 9701891089"
+        class="float-btn call-btn"
+        aria-label="Call Now"
+      >
+        📞
+      </a>
+
+      <a
+        href="https://wa.me/919701891089?text=Hi"
+        target="_blank"
+        class="float-btn whatsapp-btn"
+        aria-label="WhatsApp"
+      >
+        💬
+      </a>
+    </div>
+
+    <!-- JS -->
+
+    <script>
+      // MOBILE NAV
+
+      const menuBtn = document.getElementById("menuBtn");
+      const navLinks = document.getElementById("navLinks");
+
+      menuBtn.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      // FAQ
+
+      const faqItems = document.querySelectorAll(".faq-item");
+
+      faqItems.forEach((item) => {
+        const question = item.querySelector(".faq-question");
+
+        question.addEventListener("click", () => {
+          item.classList.toggle("active");
+        });
+      });
+
+      // CONTACT FORM
+
+      const form = document.getElementById("contactForm");
+
+      //form.addEventListener("submit", function (e) {
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        //alert("Consultation request submitted successfully.");
+
+        //form.reset();
+
+        const formData = {
+          name: form.name.value,
+          email: form.email.value,
+          phone: form.phone.value,
+          message: form.message.value,
+        };
+
+        try {
+          const response = await fetch("https://adv-website-backend.onrender.com/api/contact", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify(formData),
+          });
+
+          const data = await response.json();
+
+          if (data.success) {
+            alert("Consultation request submitted successfully.");
+            form.reset();
+          } else {
+            alert("Submission failed.");
+          }
+        } catch (error) {
+          console.error(error);
+          alert("Server error.");
+        }
+      });
+
+      // SCROLL ANIMATION
+
+      function revealOnScroll() {
+        const reveals = document.querySelectorAll(".reveal");
+
+        reveals.forEach((reveal) => {
+          const windowHeight = window.innerHeight;
+          const revealTop = reveal.getBoundingClientRect().top;
+          const revealPoint = 100;
+
+          if (revealTop < windowHeight - revealPoint) {
+            reveal.classList.add("active");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", revealOnScroll);
+
+      revealOnScroll();
+    </script>
+  </body>
+</html>
